@@ -1,0 +1,136 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: rgb(17, 113, 90);
+  color: whitesmoke;
+  font-family: "Segoe UI", sans-serif;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+
+.perfil {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+
+.contenedor-perfil {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 20px;
+}
+
+.foto-portada {
+  max-width: 200px;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 2px solid whitesmoke;
+}
+
+foto-portada:hover {
+  animation-direction: reverse;
+ }
+
+
+}
+
+
+
+
+.info-perfil {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+#yo {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+#num {
+  font-size: 1rem;
+  font-style: italic;
+}
+
+
+.historia-nacimiento {
+  color: rgb(93, 19, 134);
+  margin-bottom: 10px;
+}
+
+.descripcion-general {
+  color: lightblue;
+  margin-bottom: 10px;
+}
+
+.localizacion {
+  color: lightgoldenrodyellow;
+  margin-bottom: 10px;
+}
+
+.disco-favorito {
+  color: lightpink;
+  margin-bottom: 20px;
+}
+
+
+.datos-actuales {
+  color: rgb(133, 4, 51);
+  font-family: fantasy;
+  font-size: 1.5rem;
+  margin: 20px 0 10px;
+  letter-spacing: 1.5px;
+}
+
+
+.mov {
+  list-style-type: square;
+  margin-left: 20px;
+}
+
+.mov li {
+  margin-bottom: 8px;
+  font-style: italic;
+}
+
+.estudio {
+  color: black;
+}
+
+.liceo {
+  color: darkorange;
+}
+
+.emprendimiento {
+  color: cadetblue;
+}
+
+.motivacion {
+  color: bisque;
+}
+
+
+hr {
+  border: none;
+  height: 2px;
+  background-color: whitesmoke;
+  margin: 20px 0;
+}
+
+
+a {
+  color: white;
+  text-decoration: underline;
+}
+
+a:hover {
+  color: yellow;
+}
